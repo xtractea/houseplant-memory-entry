@@ -18,17 +18,22 @@ from pathlib import Path
 # Beat one: courtesy that costs the reader nothing and accuses anyway.
 COURTESY = "No rush at all"
 
-# Beat two: the concrete plant detail, with a date the plant remembers
-# even if the person does not.
-ROTA = "my leaves have been drooping in shifts since Tuesday"
+# Beat two: the date first, because the long memory is the accusation;
+# then the concrete plant detail, leaves drooping in shifts.
+ROTA = "since Tuesday my leaves have drooped in shifts"
 
-# Beat three: why the rota exists -- somebody has to keep the record.
-WITNESS = "so someone is always awake to watch your water glass go elsewhere"
+# Beat three: why the rota exists -- one of the leaves keeps the record,
+# and "one of us" makes the plant a household member, not an object.
+WITNESS = "so one of us is always awake to watch your water glass go elsewhere"
 
 
 def compose_note() -> str:
-    """Join the three beats into the single line the plant leaves."""
-    return f"{COURTESY}: {ROTA}, {WITNESS}."
+    """Join the three beats into the single line the plant leaves.
+
+    An em dash after the courtesy lets the politeness hang for a beat
+    before the dated evidence arrives; a colon read like a label.
+    """
+    return f"{COURTESY} \u2014 {ROTA}, {WITNESS}."
 
 
 def check_gate(note: str) -> None:
